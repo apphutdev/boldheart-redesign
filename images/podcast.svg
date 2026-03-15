@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect fill="#1A1A1A" width="400" height="400" rx="20"/>
+  <circle cx="200" cy="180" r="60" fill="none" stroke="#DE3831" stroke-width="4"/>
+  <rect x="190" y="150" width="20" height="60" rx="10" fill="#DE3831"/>
+  <path d="M160 240 L160 260 Q160 290 200 290 Q240 290 240 260 L240 240" fill="none" stroke="#C4996C" stroke-width="3"/>
+  <line x1="200" y1="290" x2="200" y2="320" stroke="#C4996C" stroke-width="3"/>
+  <text x="200" y="360" text-anchor="middle" fill="#C4996C" font-size="18" font-family="Georgia">The Fabienne Show</text>
+</svg>
